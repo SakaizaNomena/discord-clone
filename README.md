@@ -72,7 +72,7 @@ Oui. Chaque mod Discord va à l'encontre des CGU, bien que Discord ne semble pas
 
 ### Ce projet est-il abandonné ?
 
-Non. Mais je suis en projet et il est difficile d'ajouter des fonctionnalités et de corriger des bugs tout en devant faire mes devoirs.
+Non. Cependant, étant occupé par d'autres projets, les mises à jour sont ralenties pour le moment.
 
 ### Attendez, ce n'est pas si léger que ça. Que se passe-t-il ?
 
